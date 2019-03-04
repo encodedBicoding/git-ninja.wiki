@@ -1,0 +1,1 @@
+copywrite <span>&copy;</span> 2019 git-ninja
