@@ -4,7 +4,7 @@ this is the installation page for git-ninja
 Here's how to get start. For alternative installations go [[here|Installation#alternative-methods]];
 
 # contribute
-for contributions, see [[contributing-guide]]
+for contributions, see [[contribute]] guide
 # Alternative methods
 here's a list of alternative methods
 1. install using [git clone](https://git-scm.com/docs/git-clone).
